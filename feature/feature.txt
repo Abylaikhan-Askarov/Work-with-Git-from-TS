@@ -1,1 +1,1 @@
-Feature file for learning with git branches purpose
+Feature file for learning with git branches purpose.
